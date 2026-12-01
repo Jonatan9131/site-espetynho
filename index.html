@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>espetynho 🔥 | Sabor e Qualidade em Espetinhos - Sumaré-SP</title>
+    <meta name="description" content="espetynho oferece os melhores espetinhos de churrasco com sabor e qualidade incomparáveis em Sumaré-SP. Peça já e transforme seu evento com o verdadeiro sabor da brasa!">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://espetynho.github.io/">
+    <meta property="og:title" content="espetynho 🔥 | Sabor e Qualidade em Espetinhos - Sumaré-SP">
+    <meta property="og:description" content="espetynho oferece os melhores espetinhos de churrasco com sabor e qualidade incomparáveis em Sumaré-SP. Peça já e transforme seu evento com o verdadeiro sabor da brasa!">
+    <meta property="og:image" content="https://espetynho.github.io/imagens/foto_1.jpg"> <!-- Substitua pelo URL real após deploy -->
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://espetynho.github.io/">
+    <meta property="twitter:title" content="espetynho 🔥 | Sabor e Qualidade em Espetinhos - Sumaré-SP">
+    <meta property="twitter:description" content="espetynho oferece os melhores espetinhos de churrasco com sabor e qualidade incomparáveis em Sumaré-SP. Peça já e transforme seu evento com o verdadeiro sabor da brasa!">
+    <meta property="twitter:image" content="https://espetynho.github.io/imagens/foto_1.jpg"> <!-- Substitua pelo URL real após deploy -->
+
+    <!-- Favicon (Emoji de churrasco, simples e eficaz) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-bg': '#0A0A0A', // Dark charcoal/near-black
+                        'secondary-bg': '#1C1917', // Slightly lighter, warmer dark for cards
+                        'accent': '#EA580C', // Orange-600 for CTAs and highlights
+                        'text-light': '#F8F8F8', // Off-white for main text
+                        'text-muted': '#A8A29E', // Stone-400 for secondary text
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- SEO LocalBusiness JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "espetynho",
+      "image": [
+        "https://espetynho.github.io/imagens/foto_1.jpg",
+        "https://espetynho.github.io/imagens/foto_2.jpg",
+        "https://espetynho.github.io/imagens/foto_3.jpg",
+        "https://espetynho.github.io/imagens/foto_4.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "AV. SANTO IRINEU 493",
+        "addressLocality": "Sumaré",
+        "addressRegion": "SP",
+        "postalCode": "13170-000", 
+        "addressCountry": "BR"
+      },
+      "url": "https://espetynho.github.io/", 
+      "telephone": "+5519991234567", 
+      "priceRange": "R$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "10:00",
+        "closes": "22:00"
+      },
+      "sameAs": [
+        "https://www.instagram.com/espetynho",
+        "https://wa.me/5519991234567" 
+      ]
+    }
+    </script>
+<style>body,main,section,header,footer,div{opacity:1 !important;visibility:visible !important;}</style></head>
+<body class="bg-primary-bg font-sans text-text-light antialiased">
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5519991234567?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20de%20espetinhos!" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-105 active:scale-95 group focus:outline-none focus:ring-4 focus:ring-green-400">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.6-3.807-1.6-5.87C.145 5.587 5.727.067 12.042.067c3.153 0 6.135 1.233 8.356 3.454C22.62 5.738 23.852 8.72 23.852 11.873c0 6.315-5.582 11.897-11.897 11.897-1.954 0-3.877-.55-5.586-1.575L.057 24zm6.816-4.947l-.358-.21c-1.396-.816-2.61-2.264-2.61-4.228 0-1.821.83-2.996 1.49-3.666.66-.676 1.503-1.037 2.47-1.037h.007c.801 0 1.258.003 1.637.003.546-.777 1.246-1.42 2.05-1.967l.34-.204c1.233-.742 2.657-1.144 4.095-1.144 2.872 0 5.207 2.335 5.207 5.206 0 2.872-2.335 5.207-5.207 5.207-.588 0-1.16-.1-1.705-.286l-.28-.096-.28.188c-.97.643-2.096 1.05-3.328 1.05-1.233 0-2.359-.407-3.328-1.05l-.28-.188-.28.096c-.545.186-1.117.286-1.705.286zm3.33-1.066c-.19.06-.395.093-.61.093-.846 0-1.63-.314-2.227-.872-.596-.56-.91-1.344-.91-2.19 0-.846.314-1.63.91-2.19.596-.56 1.381-.872 2.227-.872.846 0 1.63.314 2.227.872.596.56.91 1.344.91 2.19 0 .846-.314 1.63-.91 2.19-.597.558-1.381.872-2.227.872zm6.656-5.918h-.007c-.42 0-.756-.337-.756-.757 0-.42.337-.756.757-.756h.007c.42 0 .756.337.756.757 0 .42-.337.756-.757.756z"/>
+        </svg>
+        <span class="sr-only">Peça no WhatsApp</span>
+    </a>
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-primary-bg/70 backdrop-blur-md border-b border-stone-800">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-3xl font-heading font-extrabold text-accent leading-none transition-transform duration-300 hover:scale-105">espetynho<span class="text-text-light text-xl"> 🔥</span></a>
+            <ul class="hidden md:flex space-x-8 text-text-light font-medium text-lg">
+                <li><a href="#home" class="transition-colors duration-300 hover:text-accent">Início</a></li>
+                <li><a href="#servicos" class="transition-colors duration-300 hover:text-accent">Serviços</a></li>
+                <li><a href="#galeria" class="transition-colors duration-300 hover:text-accent">Galeria</a></li>
+                <li><a href="#diferenciais" class="transition-colors duration-300 hover:text-accent">Diferenciais</a></li>
+                <li><a href="#contato" class="transition-colors duration-300 hover:text-accent">Contato</a></li>
+            </ul>
+            <a href="https://wa.me/5519991234567?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20de%20espetinhos!" target="_blank" class="hidden md:block bg-accent text-white px-6 py-2 rounded-xl font-bold transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-accent/50">
+                Peça Agora
+            </a>
+
+            <!-- Mobile Menu Icon (Hamburger) -->
+            <button id="mobile-menu-button" class="md:hidden text-text-light focus:outline-none focus:ring-2 focus:ring-accent rounded-md p-2">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden fixed inset-0 bg-primary-bg/95 backdrop-blur-lg z-50 flex flex-col items-center justify-center space-y-8">
+            <button id="close-mobile-menu" class="absolute top-6 right-6 text-text-light focus:outline-none focus:ring-2 focus:ring-accent rounded-md p-2">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <ul class="flex flex-col space-y-6 text-text-light font-heading text-3xl font-bold">
+                <li><a href="#home" class="block py-2 transition-colors duration-300 hover:text-accent" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Início</a></li>
+                <li><a href="#servicos" class="block py-2 transition-colors duration-300 hover:text-accent" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Serviços</a></li>
+                <li><a href="#galeria" class="block py-2 transition-colors duration-300 hover:text-accent" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Galeria</a></li>
+                <li><a href="#diferenciais" class="block py-2 transition-colors duration-300 hover:text-accent" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Diferenciais</a></li>
+                <li><a href="#contato" class="block py-2 transition-colors duration-300 hover:text-accent" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contato</a></li>
+            </ul>
+            <a href="https://wa.me/5519991234567?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20de%20espetinhos!" target="_blank" class="bg-accent text-white px-8 py-3 rounded-xl font-bold text-xl mt-8 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-accent/50">
+                Peça Agora
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="py-24 pt-32 lg:py-28 lg:pt-40 min-h-[calc(100vh-80px)] flex items-center bg-primary-bg text-text-light">
+            <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="flex flex-col justify-center text-center md:text-left">
+                    <span class="inline-block bg-accent text-white text-sm font-semibold rounded-full px-4 py-1 mb-4 self-center md:self-start shadow-md">SABOR DE VERDADE</span>
+                    <h1 class="font-heading tracking-tight font-extrabold text-4xl md:text-5xl lg:text-6xl leading-tight mb-4">
+                        espetynho: O Ponto Certo <br class="hidden md:block"> do Seu Churrasco.
+                    </h1>
+                    <p class="font-sans text-lg md:text-xl text-text-muted leading-relaxed mb-8 max-w-lg md:max-w-none mx-auto md:mx-0">
+                        Qualidade inigualável e o sabor autêntico que só a brasa oferece. Peça já e transforme seu evento!
+                    </p>
+                    <a href="https://wa.me/5519991234567?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20de%20espetinhos!" target="_blank" class="bg-accent text-white rounded-xl py-4 px-8 font-bold text-lg self-center md:self-start transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-accent/50 max-w-xs md:max-w-none">
+                        Peça Agora no WhatsApp
+                    </a>
+                </div>
+                <div class="relative w-full h-[400px] md:h-[500px] lg:h-[600px] flex justify-center items-center">
+                    <img src="imagens/foto_1.jpg" alt="Espetinho de churrasco suculento na brasa" class="w-full h-full object-cover object-center rounded-3xl shadow-2xl shadow-secondary-bg/50">
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços Section (Bento Grid) -->
+        <section id="servicos" class="py-20 lg:py-28 bg-secondary-bg text-text-light">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h2 class="font-heading tracking-tight font-bold text-3xl md:text-4xl lg:text-5xl mb-4">Nossos Espetinhos Exclusivos</h2>
+                <p class="font-sans text-lg md:text-xl text-text-muted mb-12 max-w-3xl mx-auto">
+                    Variedade e qualidade que fazem a diferença em cada mordida.
+                </p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-primary-bg p-8 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-accent/20">
+                        <div class="text-5xl mb-4">🥩</div>
+                        <h3 class="font-heading font-bold text-2xl mb-2">Espetinhos Premium</h3>
+                        <p class="text-text-muted leading-relaxed">Carnes selecionadas, cortes especiais e temperos que realçam o sabor incomparável da brasa.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-primary-bg p-8 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-accent/20">
+                        <div class="text-5xl mb-4">🎉</div>
+                        <h3 class="font-heading font-bold text-2xl mb-2">Kits para Eventos</h3>
+                        <p class="text-text-muted leading-relaxed">Monte seu churrasco com praticidade e excelência. Opções personalizadas para qualquer ocasião.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-primary-bg p-8 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-accent/20">
+                        <div class="text-5xl mb-4">🛵</div>
+                        <h3 class="font-heading font-bold text-2xl mb-2">Delivery Rápido</h3>
+                        <p class="text-text-muted leading-relaxed">Receba o melhor do churrasco onde estiver. Agilidade e sabor que chegam quentinhos até você.</p>
+                    </div>
+                    <!-- Card 4 (Bento Grid - maior) -->
+                    <div class="md:col-span-2 bg-primary-bg p-8 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 flex flex-col md:flex-row items-center justify-center text-center md:text-left transition-all duration-300 hover:scale-[1.01] hover:shadow-accent/20">
+                        <div class="text-5xl md:text-7xl mb-4 md:mb-0 md:mr-6">🌟</div>
+                        <div>
+                            <h3 class="font-heading font-bold text-2xl md:text-3xl mb-2">Atendimento Personalizado</h3>
+                            <p class="text-text-muted leading-relaxed max-w-2xl">Sua experiência é única para nós. Conte com um atendimento dedicado para garantir a melhor compra e satisfação total.</p>
+                        </div>
+                    </div>
+                    <!-- Card 5 (Aproveitando a foto 4 para um serviço visual) -->
+                    <div class="relative bg-primary-bg rounded-3xl border border-stone-800 overflow-hidden shadow-xl shadow-primary-bg/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-accent/20 group">
+                        <img src="imagens/foto_4.jpg" alt="Churrasqueiro preparando espetinhos" class="w-full aspect-[4/5] object-cover object-top filter grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-bg to-transparent opacity-90 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                            <span class="text-5xl mb-2">👨‍🍳</span>
+                            <h3 class="font-heading font-bold text-2xl mb-1">Qualidade Artesanal</h3>
+                            <p class="text-text-muted leading-relaxed">Paixão e expertise em cada corte, em cada tempero. O sabor da tradição em suas mãos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria Section -->
+        <section id="galeria" class="py-20 lg:py-28 bg-primary-bg text-text-light">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h2 class="font-heading tracking-tight font-bold text-3xl md:text-4xl lg:text-5xl mb-4">A Brasa que Inspira</h2>
+                <p class="font-sans text-lg md:text-xl text-text-muted mb-12 max-w-3xl mx-auto">
+                    Momentos saborosos capturados em cada imagem. Veja a qualidade que oferecemos.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Gallery Item 1 -->
+                    <div class="relative rounded-3xl overflow-hidden group shadow-xl shadow-secondary-bg/30 transition-transform duration-300 hover:-translate-y-1 hover:shadow-accent/20">
+                        <img src="imagens/foto_1.jpg" alt="Espetinho na churrasqueira" class="w-full aspect-[4/5] object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-bg/70 to-transparent opacity-100 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <p class="text-text-light font-heading font-bold text-xl">Churrasco Perfeito</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 2 -->
+                    <div class="relative rounded-3xl overflow-hidden group shadow-xl shadow-secondary-bg/30 transition-transform duration-300 hover:-translate-y-1 hover:shadow-accent/20">
+                        <img src="imagens/foto_2.jpg" alt="Espetinhos variados prontos" class="w-full aspect-[4/5] object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-bg/70 to-transparent opacity-100 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <p class="text-text-light font-heading font-bold text-xl">Sabor Irresistível</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 3 -->
+                    <div class="relative rounded-3xl overflow-hidden group shadow-xl shadow-secondary-bg/30 transition-transform duration-300 hover:-translate-y-1 hover:shadow-accent/20">
+                        <img src="imagens/foto_3.jpg" alt="Detalhe de espetinho temperado" class="w-full aspect-[4/5] object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-bg/70 to-transparent opacity-100 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <p class="text-text-light font-heading font-bold text-xl">Tempero Secreto</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 4 -->
+                    <div class="relative rounded-3xl overflow-hidden group shadow-xl shadow-secondary-bg/30 transition-transform duration-300 hover:-translate-y-1 hover:shadow-accent/20">
+                        <img src="imagens/foto_4.jpg" alt="Preparação de carne para espetinho" class="w-full aspect-[4/5] object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-bg/70 to-transparent opacity-100 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <p class="text-text-light font-heading font-bold text-xl">Paixão pela Brasa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais Section -->
+        <section id="diferenciais" class="py-20 lg:py-28 bg-secondary-bg text-text-light">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h2 class="font-heading tracking-tight font-bold text-3xl md:text-4xl lg:text-5xl mb-4">Por Que Escolher espetynho?</h2>
+                <p class="font-sans text-lg md:text-xl text-text-muted mb-12 max-w-3xl mx-auto">
+                    Compromisso com o sabor, a qualidade e a sua satisfação em cada espetinho.
+                </p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Diferencial 1 -->
+                    <div class="bg-primary-bg p-6 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 flex flex-col items-center text-center transition-all duration-300 hover:scale-[1.03] hover:shadow-accent/20">
+                        <div class="text-5xl mb-4 text-accent">🌱</div>
+                        <h3 class="font-heading font-bold text-2xl mb-2">Ingredientes Frescos</h3>
+                        <p class="text-text-muted leading-relaxed">Apenas as melhores carnes e temperos, garantindo sabor e saúde.</p>
+                    </div>
+                    <!-- Diferencial 2 -->
+                    <div class="bg-primary-bg p-6 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 flex flex-col items-center text-center transition-all duration-300 hover:scale-[1.03] hover:shadow-accent/20">
+                        <div class="text-5xl mb-4 text-accent">🖐️</div>
+                        <h3 class="font-heading font-bold text-2xl mb-2">Preparo Artesanal</h3>
+                        <p class="text-text-muted leading-relaxed">Cuidado em cada etapa, do corte à brasa, com a tradição do churrasco.</p>
+                    </div>
+                    <!-- Diferencial 3 -->
+                    <div class="bg-primary-bg p-6 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 flex flex-col items-center text-center transition-all duration-300 hover:scale-[1.03] hover:shadow-accent/20">
+                        <div class="text-5xl mb-4 text-accent">⭐</div>
+                        <h3 class="font-heading font-bold text-2xl mb-2">Atendimento VIP</h3>
+                        <p class="text-text-muted leading-relaxed">Sua experiência é nossa prioridade, com cordialidade e eficiência.</p>
+                    </div>
+                    <!-- Diferencial 4 -->
+                    <div class="bg-primary-bg p-6 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 flex flex-col items-center text-center transition-all duration-300 hover:scale-[1.03] hover:shadow-accent/20">
+                        <div class="text-5xl mb-4 text-accent">📍</div>
+                        <h3 class="font-heading font-bold text-2xl mb-2">Localização Estratégica</h3>
+                        <p class="text-text-muted leading-relaxed">Em Sumaré-SP, fácil de encontrar e fazer seu pedido.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Localização e Contato Section -->
+        <section id="contato" class="py-20 lg:py-28 bg-primary-bg text-text-light">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h2 class="font-heading tracking-tight font-bold text-3xl md:text-4xl lg:text-5xl mb-4">Onde Nos Encontrar</h2>
+                <p class="font-sans text-lg md:text-xl text-text-muted mb-12 max-w-3xl mx-auto">
+                    Visite-nos ou entre em contato para fazer seu pedido. Estamos prontos para te atender!
+                </p>
+
+                <div class="flex flex-col items-center space-y-8 md:space-y-0 md:flex-row md:justify-center md:space-x-12">
+                    <div class="bg-secondary-bg p-8 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 max-w-md w-full transition-transform duration-300 hover:scale-[1.02] hover:shadow-accent/20">
+                        <h3 class="font-heading font-bold text-2xl mb-4 text-accent">Nosso Endereço</h3>
+                        <p class="font-sans text-text-light text-lg mb-2">
+                            AV. SANTO IRINEU 493
+                        </p>
+                        <p class="font-sans text-text-muted text-md">
+                            Sumaré-SP
+                        </p>
+                        <div class="mt-6">
+                            <a href="https://maps.app.goo.gl/YourGoogleMapsLinkHere" target="_blank" class="inline-flex items-center bg-accent text-white px-6 py-3 rounded-xl font-bold transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-accent/50">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5 mr-2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                                </svg>
+                                Abrir no Mapa
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bg-secondary-bg p-8 rounded-3xl border border-stone-800 shadow-xl shadow-primary-bg/30 max-w-md w-full transition-transform duration-300 hover:scale-[1.02] hover:shadow-accent/20">
+                        <h3 class="font-heading font-bold text-2xl mb-4 text-accent">Fale Conosco</h3>
+                        <p class="font-sans text-text-light text-lg mb-4">
+                            Atendimento rápido via WhatsApp e Instagram.
+                        </p>
+                        <div class="flex flex-col space-y-4">
+                            <a href="https://wa.me/5519991234567?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20de%20espetinhos!" target="_blank" class="inline-flex items-center justify-center bg-green-500 text-white px-6 py-3 rounded-xl font-bold transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-green-400/50">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.6-3.807-1.6-5.87C.145 5.587 5.727.067 12.042.067c3.153 0 6.135 1.233 8.356 3.454C22.62 5.738 23.852 8.72 23.852 11.873c0 6.315-5.582 11.897-11.897 11.897-1.954 0-3.877-.55-5.586-1.575L.057 24zm6.816-4.947l-.358-.21c-1.396-.816-2.61-2.264-2.61-4.228 0-1.821.83-2.996 1.49-3.666.66-.676 1.503-1.037 2.47-1.037h.007c.801 0 1.258.003 1.637.003.546-.777 1.246-1.42 2.05-1.967l.34-.204c1.233-.742 2.657-1.144 4.095-1.144 2.872 0 5.207 2.335 5.207 5.206 0 2.872-2.335 5.207-5.207 5.207-.588 0-1.16-.1-1.705-.286l-.28-.096-.28.188c-.97.643-2.096 1.05-3.328 1.05-1.233 0-2.359-.407-3.328-1.05l-.28-.188-.28.096c-.545.186-1.117.286-1.705.286zm3.33-1.066c-.19.06-.395.093-.61.093-.846 0-1.63-.314-2.227-.872-.596-.56-.91-1.344-.91-2.19 0-.846.314-1.63.91-2.19.596-.56 1.381-.872 2.227-.872.846 0 1.63.314 2.227.872.596.56.91 1.344.91 2.19 0 .846-.314 1.63-.91 2.19-.597.558-1.381.872-2.227.872zm6.656-5.918h-.007c-.42 0-.756-.337-.756-.757 0-.42.337-.756.757-.756h.007c.42 0 .756.337.756.757 0 .42-.337.756-.757.756z"/></svg>
+                                WhatsApp: (19) 99123-4567
+                            </a>
+                            <a href="https://www.instagram.com/espetynho" target="_blank" class="inline-flex items-center justify-center bg-pink-600 text-white px-6 py-3 rounded-xl font-bold transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-pink-500/50">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2.716 0 3.056.01 4.12.06c1.064.05 1.79.212 2.458.468.682.26 1.275.632 1.84.996.57.368 1.043.837 1.488 1.282.445.445.914.914 1.282 1.488.364.565.736 1.158.996 1.84.256.668.418 1.394.468 2.458.05 1.064.06 1.404.06 4.12s-.01 3.056-.06 4.12c-.05 1.064-.212 1.79-.468 2.458-.26.682-.632 1.275-.996 1.84-.368.57-.837 1.043-1.282 1.488-.445.445-.914.914-1.488 1.282-.565.364-1.158.736-1.84.996-.668.256-1.394.418-2.458.468-1.064.05-1.404.06-4.12.06s-3.056-.01-4.12-.06c-1.064-.05-1.79-.212-2.458-.468-.682-.26-1.275-.632-1.84-.996-.57-.368-1.043-.837-1.488-1.282-.445-.445-.914-.914-1.282-1.488-.364-.565-.736-1.158-.996-1.84-.256-.668-.418-1.394-.468-2.458-.05-1.064-.06-1.404-.06-4.12s.01-3.056.06-4.12c.05-1.064.212-1.79.468-2.458.26-.682.632-1.275.996-1.84.368-.57.837-1.043 1.282-1.488.445-.445.914-.914 1.488-1.282.565-.364 1.158-.736 1.84-.996.668-.256 1.394-.418 2.458-.468 1.064-.05 1.404-.06 4.12-.06zm0 2.16c-2.784 0-3.136.01-4.23.06c-1.094.05-1.79.207-2.28.396-.52.2-.958.47-1.38.892-.42.422-.692.86-.892 1.38-.189.49-.346 1.186-.396 2.28-.05 1.094-.06 1.446-.06 4.23s.01 3.136.06 4.23c.05 1.094.207 1.79.396 2.28.2.52.47.958.892 1.38.422.42.86.692 1.38.892.49.189 1.186.346 2.28.396 1.094.05 1.446.06 4.23.06s3.136-.01 4.23-.06c1.094-.05 1.79-.207 2.28-.396.52-.2.958-.47 1.38-.892.42-.422.692-.86.892-1.38.189-.49.346-1.186.396-2.28.05-1.094.06-1.446.06-4.23s-.01-3.136-.06-4.23c-.05-1.094-.207-1.79-.396-2.28-.2-.52-.47-.958-.892-1.38-.422-.42-.86-.692-1.38-.892-.49-.189-1.186-.346-2.28-.396-1.094-.05-1.446-.06-4.23-.06zm0 3.633c-2.466 0-4.467 2.001-4.467 4.467s2.001 4.467 4.467 4.467 4.467-2.001 4.467-4.467-2.001-4.467-4.467-4.467zm0 7.333c-1.583 0-2.867-1.284-2.867-2.866 0-1.583 1.284-2.867 2.867-2.867s2.867 1.284 2.867 2.867c0 1.582-1.284 2.866-2.867 2.866zm5.823-7.584c-.54 0-.977-.436-.977-.976s.436-.976.977-.976c.54 0 .977.436.977.976s-.437.976-.977.976z"/></svg>
+                                Instagram: @espetynho
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary-bg py-12 lg:py-16 border-t border-stone-800 text-text-muted">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <a href="#home" class="text-3xl font-heading font-extrabold text-accent leading-none transition-transform duration-300 hover:scale-105 inline-block mb-6">espetynho<span class="text-text-light text-xl"> 🔥</span></a>
+            <p class="font-sans text-md mb-4 max-w-2xl mx-auto">
+                Sabor e Qualidade que fazem a diferença em cada brasa. Seu churrasco, nossa paixão.
+            </p>
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://www.instagram.com/espetynho" target="_blank" class="text-text-muted hover:text-accent transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2.716 0 3.056.01 4.12.06c1.064.05 1.79.212 2.458.468.682.26 1.275.632 1.84.996.57.368 1.043.837 1.488 1.282.445.445.914.914 1.282 1.488.364.565.736 1.158.996 1.84.256.668.418 1.394.468 2.458.05 1.064.06 1.404.06 4.12s-.01 3.056-.06 4.12c-.05 1.064-.212 1.79-.468 2.458-.26.682-.632 1.275-.996 1.84-.368.57-.837 1.043-1.282 1.488-.445.445-.914.914-1.488 1.282-.565.364-1.158.736-1.84.996-.668.256-1.394.418-2.458.468-1.064.05-1.404.06-4.12.06s-3.056-.01-4.12-.06c-1.064-.05-1.79-.212-2.458-.468-.682-.26-1.275-.632-1.84-.996-.57-.368-1.043-.837-1.488-1.282-.445-.445-.914-.914-1.282-1.488-.364-.565-.736-1.158-.996-1.84-.256-.668-.418-1.394-.468-2.458-.05-1.064-.06-1.404-.06-4.12s.01-3.056.06-4.12c.05-1.064.212-1.79.468-2.458.26-.682.632-1.275.996-1.84.368-.57.837-1.043 1.282-1.488.445-.445.914-.914 1.282-1.488.565-.364 1.158-.736 1.84-.996.668-.256 1.394-.418 2.458-.468 1.064-.05 1.404-.06 4.12-.06zm0 2.16c-2.784 0-3.136.01-4.23.06c-1.094.05-1.79.207-2.28.396-.52.2-.958.47-1.38.892-.42.422-.692.86-.892 1.38-.189.49-.346 1.186-.396 2.28-.05 1.094-.06 1.446-.06 4.23s.01 3.136.06 4.23c.05 1.094.207 1.79.396 2.28.2.52.47.958.892 1.38.422.42.86.692 1.38.892.49.189 1.186.346 2.28.396 1.094.05 1.446.06 4.23.06s3.136-.01 4.23-.06c1.094-.05 1.79-.207 2.28-.396.2-.52.47-.958.892-1.38.422-.42.692-.86.892-1.38.189-.49.346-1.186.396-2.28.05-1.094.06-1.446.06-4.23s-.01-3.136-.06-4.23c-.05-1.094-.207-1.79-.396-2.28-.2-.52-.47-.958-.892-1.38-.422-.42-.86-.692-1.38-.892-.49-.189-1.186-.346-2.28-.396-1.094-.05-1.446-.06-4.23-.06zm0 3.633c-2.466 0-4.467 2.001-4.467 4.467s2.001 4.467 4.467 4.467 4.467-2.001 4.467-4.467-2.001-4.467-4.467-4.467zm0 7.333c-1.583 0-2.867-1.284-2.867-2.866 0-1.583 1.284-2.867 2.867-2.867s2.867 1.284 2.867 2.867c0 1.582-1.284 2.866-2.867 2.866zm5.823-7.584c-.54 0-.977-.436-.977-.976s.436-.976.977-.976c.54 0 .977.436.977.976s-.437.976-.977.976z"/></svg>
+                    <span class="sr-only">Instagram</span>
+                </a>
+                <a href="https://wa.me/5519991234567" target="_blank" class="text-text-muted hover:text-accent transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.6-3.807-1.6-5.87C.145 5.587 5.727.067 12.042.067c3.153 0 6.135 1.233 8.356 3.454C22.62 5.738 23.852 8.72 23.852 11.873c0 6.315-5.582 11.897-11.897 11.897-1.954 0-3.877-.55-5.586-1.575L.057 24zm6.816-4.947l-.358-.21c-1.396-.816-2.61-2.264-2.61-4.228 0-1.821.83-2.996 1.49-3.666.66-.676 1.503-1.037 2.47-1.037h.007c.801 0 1.258.003 1.637.003.546-.777 1.246-1.42 2.05-1.967l.34-.204c1.233-.742 2.657-1.144 4.095-1.144 2.872 0 5.207 2.335 5.207 5.206 0 2.872-2.335 5.207-5.207 5.207-.588 0-1.16-.1-1.705-.286l-.28-.096-.28.188c-.97.643-2.096 1.05-3.328 1.05-1.233 0-2.359-.407-3.328-1.05l-.28-.188-.28.096c-.545.186-1.117.286-1.705.286zm3.33-1.066c-.19.06-.395.093-.61.093-.846 0-1.63-.314-2.227-.872-.596-.56-.91-1.344-.91-2.19 0-.846.314-1.63.91-2.19.596-.56 1.381-.872 2.227-.872.846 0 1.63.314 2.227.872.596.56.91 1.344.91 2.19 0 .846-.314 1.63-.91 2.19-.597.558-1.381.872-2.227.872zm6.656-5.918h-.007c-.42 0-.756-.337-.756-.757 0-.42.337-.756.757-.756h.007c.42 0 .756.337.756.757 0 .42-.337.756-.757.756z"/></svg>
+                    <span class="sr-only">WhatsApp</span>
+                </a>
+            </div>
+            <p class="font-sans text-sm">
+                &copy; 2024 espetynho. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMobileMenu = document.getElementById('close-mobile-menu');
+        const navLinks = mobileMenu.querySelectorAll('a');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+        });
+
+        closeMobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
